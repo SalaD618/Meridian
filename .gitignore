@@ -1,0 +1,60 @@
+## Ignore Visual Studio cache and temp files
+.vs/
+*.user
+*.suo
+*.cache
+*.db
+*.log
+*.vsidx
+
+## Build outputs
+bin/
+obj/
+out/
+
+## .NET specific
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+## ASP.NET / Blazor
+wwwroot/dist/
+wwwroot/node_modules/
+node_modules/
+npm-debug.log
+yarn-debug.log
+yarn-error.log
+
+## Publish output
+publish/
+*.pubxml
+*.pubxml.user
+
+## Configuration
+appsettings.Development.json
+appsettings.Local.json
+
+## Logs
+*.log
+
+## IDE specific
+*.idea/
+*.vscode/
+*.code-workspace
+
+## OneDrive sync conflicts
+*.tmp
+*.lnk
+~$*
+
+## Windows specific
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+## Other
+*.pdb
+*.mdb
+*.bak
+*.old
+*.orig
